@@ -1,0 +1,42 @@
+C:\Users\Intern>nmap -sS 192.168.1.0/24
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-05 13:38 +0530
+Nmap scan report for local.airtelfiber.com (192.168.1.1)
+Host is up (0.23s latency).
+Not shown: 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+53/tcp   open  domain
+80/tcp   open  http
+443/tcp  open  https
+5555/tcp open  freeciv
+MAC Address: F0:ED:B8:0A:BF:48 (Servercom (India) Private Limited)
+
+Nmap scan report for 192.168.1.2
+Host is up (0.22s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+MAC Address: C2:C9:E3:0E:E9:2A (Unknown)
+
+Nmap scan report for 192.168.1.14
+Host is up (0.00079s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Nmap done: 256 IP addresses (4 hosts up) scanned in 307.88 second
+
+
+Port 53/tcp	is used for Dns - It translates human readable urls to ip addressess
+Potential vulnerabilities: DNS cache poisoning, DNS amplification attacks, or exploits like CVE-2020-12662 (SIGRed)
+
+Port 80/tcp	is used for http
+Potential vulnerabilities: Default credentials (admin/admin), outdated firmware (CVE-2023-XXXX), or web interface vulnerabilities
+
+Port 443/tcp is used for https
+Potential vulnerabilities: Heartbleed (CVE-2014-0160) if old, or TLS vulnerabilities
+
+Port 22/tcp	 is used for ssh which is a file transfer service
+Potential vulnerabilities: Weak passwords, outdated OpenSSH (CVE-2021-41617), or allow root login
